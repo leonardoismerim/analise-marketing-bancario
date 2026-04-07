@@ -34,7 +34,7 @@ Meses com alta conversão possuem baixo volume de dados
 Importância de analisar proporção + volume
 
 🛠️ Tecnologias utilizadas
-Python
-Pandas
-Plotly
+Python,
+Pandas,
+Plotly,
 Jupyter Notebook
